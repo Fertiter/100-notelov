@@ -14,7 +14,7 @@
     // Необязательно: цифровой PIN перед входом (например, '1705'). Пусто = без пароля.
     accessPin: '',
     // Бесплатный ключ с https://web3forms.com — чтобы пришло письмо при 100 / 100
-    notifyAccessKey: '',
+    notifyAccessKey: '2ff1c530-aecd-44fc-9f3b-da532c35cde2',
     // Или ссылка формы с https://formspree.io
     formspreeUrl: ''
   };
